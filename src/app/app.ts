@@ -1,11 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-
+import { Images } from './images/images';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Images],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
 export class App {
   protected readonly title = signal('APIjson');

@@ -1,0 +1,23 @@
+<div class="container mt-3">
+  <div class="panel panel-primary">
+    <div class="panel-heading">
+      <h3>Composante galerie</h3>
+    </div>
+
+    <div class="panel-body">
+      <form #f="ngForm" (ngSubmit)="onSearch(f.value)">
+        <div class="form-group">
+          <label>Mot clé :</label>
+          <input type="text" name="motCle" ngModel required class="form-control" />
+        </div>
+
+        <button class="btn btn-primary mt-2">Chercher</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 🔥 Affichage des images -->
+  @for (img of images; track img.id) {
+    <img [src]="img.webformatURL" />
+  }
+</div>
